@@ -290,3 +290,26 @@ exec_always --no-startup-id "$HOME/.config/polybar/launch.sh"
 
 # Picom compositor (window effects with better performance)
 exec_always --no-startup-id "pkill picom; picom -b"
+
+# ===== OBS MACROPAD SHORTCUTS =====
+# Swallow the MacroPad's OBS shortcuts (Ctrl+Alt+Shift+key) so the focused window
+# never reacts to them. OBS reads the keyboard state directly and still sees them.
+# Keypad 7 8 9 / 4 5 6 / 1 2 3 / 0, Page Up, Page Down
+bindcode Ctrl+Mod1+Shift+79 nop
+bindcode Ctrl+Mod1+Shift+80 nop
+bindcode Ctrl+Mod1+Shift+81 nop
+bindcode Ctrl+Mod1+Shift+83 nop
+bindcode Ctrl+Mod1+Shift+84 nop
+bindcode Ctrl+Mod1+Shift+85 nop
+bindcode Ctrl+Mod1+Shift+87 nop
+bindcode Ctrl+Mod1+Shift+88 nop
+bindcode Ctrl+Mod1+Shift+89 nop
+bindcode Ctrl+Mod1+Shift+90 nop
+bindcode Ctrl+Mod1+Shift+112 nop
+bindcode Ctrl+Mod1+Shift+117 nop
+# S X R T P: start/stop stream, start/stop recording, pause
+bindcode Ctrl+Mod1+Shift+39 nop
+bindcode Ctrl+Mod1+Shift+53 nop
+bindcode Ctrl+Mod1+Shift+27 nop
+bindcode Ctrl+Mod1+Shift+28 nop
+bindcode Ctrl+Mod1+Shift+33 nop
